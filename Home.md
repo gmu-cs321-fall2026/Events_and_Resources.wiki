@@ -3,8 +3,7 @@ Welcome to the Events_and_Resources wiki
 # Subsystem 3 — Interface Contract v1
  
 **Subsystem:** Career Events & Resources
-**Version:** v1 (Sprint 1) · **Last updated:** 2026-09-29
-**Repo:** `gmu-cs321-fall2026/Events_and_Resources` (`main`)
+**Version:** v1 (Sprint 1) · **Last updated:** 2026-09-28
  
 > Any change to this page is posted here within 48 hours (SOW §6).
  
