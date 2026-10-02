@@ -156,4 +156,17 @@ No events → `"items": []`, `"totalCount": 0`, still `200`.
 | 2 | `GET /events/{id}`, `POST /events/{id}/register`, `GET /users/{userId}/events/registered` |
 | 2 | Shared Core auth: `401` without a valid token; `403` if a non-staff user calls `POST /events` |
 | 3 | `PUT /events/{id}`, `DELETE /events/{id}` (staff only); `GET /resources`, `GET /opportunities` |
+
+
+## Tech stack
+
+| Layer | Tool | What it does |
+|---|---|---|
+| Frontend | React (Vite) | What the user sees |
+| HTTP / API | Spring Boot | Receives requests from React (e.g. `GET /events`) and sends back JSON |
+| Backend logic | Java | Business rules (validation, capacity checks, etc.) |
+| Database access | JDBC | Lets Java read and write data in PostgreSQL |
+| Database | PostgreSQL | Stores the data permanently |
+
+**Request flow:** React → Spring Boot → Java services → JDBC → PostgreSQL
  
