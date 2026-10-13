@@ -19,17 +19,17 @@ Any change to the contract is posted here within **48 hours** (SOW §6).
 
 Status from the Sprint 2 board (Sprint 2: Basic event register, Sep 29 – Oct 13).
 
-| Endpoint | Who can call it | Status | Jira |
+| Endpoint | Who can call it | Status 
 |---|---|---|---|
-| `GET /events` (list) | Anyone | 🟡 In progress: filters `from`, `to`, `category`, `audience`, `format` | MASON-31 |
+| `GET /events` (list) | Anyone | 🟡 In progress: filters `from`, `to`, `category`, `audience`, `format` 
 | `GET /events/{id}` (detail + pop-up) | Anyone | ✅ Done | MASON-32 |
-| `POST /events` (create) | Career Services Staff | 🟡 In progress; auth rule (403 for non-staff) ✅ done | MASON-28, MASON-34 |
-| `POST /events/{id}/register` | Any logged-in user | ✅ Done | MASON-33, MASON-6 |
-| `GET /users/{userId}/events/registered` | The user, or staff/admin | ✅ Done | MASON-33 |
-| Auth: 401 without token, 403 for non-staff | — | ✅ Done (test tokens until Shared Core is ready) | MASON-34 |
-| Frontend ↔ backend connection | — | ✅ Done | MASON-27 |
-| PostgreSQL storage | — | 🟡 In progress | MASON-35 |
-| `GET /resources`, `GET /opportunities` | TBD | ⏳ Sprint 3 | — |
+| `POST /events` (create) | Career Services Staff | 🟡 In progress; auth rule (403 for non-staff) ✅ done 
+| `POST /events/{id}/register` | Any logged-in user | ✅ Done
+| `GET /users/{userId}/events/registered` | The user, or staff/admin | ✅ Done
+| Auth: 401 without token, 403 for non-staff | — | ✅ Done (test tokens until Shared Core is ready) 
+| Frontend ↔ backend connection | — | ✅ Done 
+| PostgreSQL storage | — | 🟡 In progress 
+| `GET /resources`, `GET /opportunities` | TBD | ⏳ Sprint 3 |
 
 Full request/response details and every error code: [[Subsystem 3 — Interface Contract v2]].
 
