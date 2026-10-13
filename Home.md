@@ -43,6 +43,11 @@ Full request/response details and every error code: [[Subsystem 3 — Interface 
 ---
 
 ## Run it locally
+### Other teams / Q&I (container)
+From the repo root:
+`docker build -t events-resources .` then `docker run -p 5173:5173 events-resources` → `http://localhost:5173`
+
+⚠️ **Current limitation:** the container runs the **frontend only**. The backend (Spring Boot + PostgreSQL) isn't in the container yet. We're working on it. Until then, see "Our team (development)" below to run the backend.
 
 **Backend** (Spring Boot + PostgreSQL)
 1. Start the database once:
