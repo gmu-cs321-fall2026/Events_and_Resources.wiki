@@ -49,6 +49,7 @@ From the repo root:
 
 ⚠️ **Current limitation:** the container runs the **frontend only**. The backend (Spring Boot + PostgreSQL) isn't in the container yet. We're working on it. Until then, see "Our team (development)" below to run the backend.
 
+### Our team (development)
 **Backend** (Spring Boot + PostgreSQL)
 1. Start the database once:
    `docker run --name events-db -e POSTGRES_PASSWORD=dev -e POSTGRES_DB=events -p 5432:5432 -d postgres:17`
@@ -56,7 +57,7 @@ From the repo root:
 
 **Frontend** (React + Vite)
 - From `frontend/`: `npm install`, then `npm run dev` → `http://localhost:5173`
-- No backend? Use `VITE_USE_MOCK=true npm run dev`.
+- No backend? `VITE_USE_MOCK=true npm run dev`
 
 **Test tokens** (send as `Authorization: Bearer <token>`)
 
