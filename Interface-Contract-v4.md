@@ -33,6 +33,7 @@
 | `POST /events/{id}/register` | **Built** (`main`) |
 | `GET /users/{userId}/events/registered` | **Built** (`main`) |
 | CI: GitHub Actions on every PR into `main` | **Built** (`main`) |
+| Docker: whole service (API + page + PostgreSQL) via `docker compose up --build` | **Built** (`main`) |
 | Keyword search `?q=` on `GET /events` | **Planned** |
 | `PUT /events/{id}`, `DELETE /events/{id}` | **Planned** |
 | `GET /resources`, `GET /opportunities` | **Planned**. Database tables exist, no endpoints yet |
@@ -44,6 +45,7 @@ docker rm -f events-db
 docker run --name events-db -e POSTGRES_PASSWORD=dev -e POSTGRES_DB=events -p 5432:5432 -d postgres:17
 ```
 Then from `backend/`: `./mvnw spring-boot:run` → `http://localhost:8080`. Tables, categories, audiences, and seven sample events (Oct–Dec 2026) are created at startup.
+**Or run everything with Docker** (no Java needed): from the repo root, `docker compose up --build` → `http://localhost:8080`. See [[Docker and Architecture]].
  
 ---
  
