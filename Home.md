@@ -1,35 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Subsystem 3 — Interface Contract v8</h1>
-<p><strong>Subsystem:</strong> Career Events &amp; Resources<br>
-<strong>Version:</strong> v8 (Sprint 5) · <strong>Last updated:</strong> 2026-11-19<br>
-<strong>Repo:</strong> <code>gmu-cs321-fall2026/Events_and_Resources</code> · matches <code>main</code> at PR #34 (keyword search: branch <code>Cindy</code>)</p>
-<blockquote>
-<p>Any change to this page is posted here within 48 hours.
-v8 follows [[Interface Contract v6]] (there was no published v7). Full details of anything marked <em>(unchanged)</em> are in [[Interface Contract v6]], [[Interface contract v5]] and [[Interface Contract v4]].</p>
-</blockquote>
-<h2>What changed since v6</h2>
-
-Change | Who | Type
--- | -- | --
-New: POST /session/login: email + password → token (website login, works in both AUTH_MODEs) | Additive
-New: GET /session/me: who does this token belong to? → userId, roles, staff  | Additive
-New: PUT /events/{id}/register/reminder: turn "remind me the day before" on/off | Additive
-New: GET /registrations/reminders: who turned on a reminder, for Notifications to read (staff/admin token) | Additive
-New: GET /users/me/events/registered: the logged-in user's own registered events, for the "My events" calendar | Additive
-New: POST /events/{id}/waitlist, DELETE /events/{id}/waitlist: join / leave the waitlist of a full event | Additive
-New: GET /events/{id}/waitlist, PUT /events/{id}/capacity: see the waitlist, change capacity; open seats go to the waitlist automatically, staff or admin (MASON-19) | Additive
-New: GET /events?q=resume: keyword search in title, host, location, audience and category | Additive
-New: GET/POST /opportunities, GET/PUT/DELETE /opportunities/{id}: job and internship postings | Additive
-New fields remind, waitlisted, waitlistPosition in GET /events/{id}/register; remind in the POST /events/{id}/register response | Additive
-Behavior: cancelling a registration (DELETE /events/{id}/register) gives the freed seat to the first person on the waitlist | Behavior
-New error codes: ALREADY_WAITLISTED, SPOTS_AVAILABLE (409), NOT_WAITLISTED (404) | Additive
-Database: registrations.remind column, new waitlist table (both added automatically) | Internal
-Website: login bar; staff buttons follow the user's real roles; Docker image starts logged out | Internal (no API change)
-
-</body></html><!--EndFragment-->
-</body>
-</html># Subsystem 3 — Interface Contract v8
+# Subsystem 3 — Interface Contract v8
 
 **Subsystem:** Career Events & Resources
 **Version:** v8 (Sprint 5) · **Last updated:** 2026-11-19
@@ -40,8 +9,8 @@ Website: login bar; staff buttons follow the user's real roles; Docker image sta
 
 ## What changed since v6
 
-| Change | Who | Type |
-|---|---|---|
+| Change | Type |
+|---|---|
 | **New:** `POST /session/login`: email + password → token (website login, works in both `AUTH_MODE`s) | Additive |
 | **New:** `GET /session/me`: who does this token belong to? → `userId`, `roles`, `staff` | Additive |
 | **New:** `PUT /events/{id}/register/reminder`: turn "remind me the day before" on/off | Additive |
@@ -52,13 +21,14 @@ Website: login bar; staff buttons follow the user's real roles; Docker image sta
 | **New:** `GET /events?q=resume`: keyword search in title, host, location, audience and category | Additive |
 | **New:** `GET/POST /opportunities`, `GET/PUT/DELETE /opportunities/{id}`: job and internship postings | Additive |
 | **New fields** `remind`, `waitlisted`, `waitlistPosition` in `GET /events/{id}/register`; `remind` in the `POST /events/{id}/register` response | Additive |
-| **Behavior:** cancelling a registration (`DELETE /events/{id}/register`) gives the freed seat to the first person on the waitlist | Yasmin | Behavior |
+| **Behavior:** cancelling a registration (`DELETE /events/{id}/register`) gives the freed seat to the first person on the waitlist  | Behavior |
+| **Behavior:** registering (`POST /events/{id}/register`), or getting a seat from the waitlist, now sends a confirmation through Notifications. If Notifications is down, registering still works | Behavior |
 | **New error codes:** `ALREADY_WAITLISTED`, `SPOTS_AVAILABLE` (409), `NOT_WAITLISTED` (404) | Additive |
 | **Database:** `registrations.remind` column, new `waitlist` table (both added automatically) | Internal |
 | Website: login bar; staff buttons follow the user's real roles; Docker image starts **logged out** | Internal (no API change) |
 
 **Nothing was removed or renamed**, so v6 callers keep working. **No other subsystem has to change anything for v8.**
-**Notifications:** we don't post reminders to you; you read `GET /registrations/reminders` when you're ready to send them. See [[Reminders](https://claude.ai/chat/eca987cb-e3c1-4b91-aa32-d72c57d54f0a#get-registrationsreminders--who-wants-a-reminder-new)](#get-registrationsreminders--who-wants-a-reminder-new).
+**Notifications:** we post one message to you, the registration confirmation (`POST /api/notifications/template`, template `registration`). Reminders are still yours to read from `GET /registrations/reminders`.
 
 ---
 
@@ -78,8 +48,7 @@ Website: login bar; staff buttons follow the user's real roles; Docker image sta
 | `GET /resources`, student submissions | **Coming soon** |
 | Staff approval of student resources | **Coming soon** |
 | `PUT` / `DELETE /events/{id}` | **Coming soon** |
-| Registration confirmation / "you got a spot" via Notifications | **Coming soon** |
-
+| Registration confirmation via Notifications (also sent when someone gets a seat from the waitlist) | **Built**  *(new)* |
 **Database:** after pulling v8, restart the backend (`docker compose up --build`). `schema.sql` adds the `remind` column (`ADD COLUMN IF NOT EXISTS`) and the `waitlist` table (`CREATE TABLE IF NOT EXISTS`) by itself, so **no need to recreate your database**.
 
 ---
@@ -278,7 +247,7 @@ The same list as `GET /users/{userId}/events/registered`, but the user comes fro
   1. Staff/admin **raise the capacity** (`PUT /events/{id}/capacity`), e.g. 30 → 35 lets in up to 5 people from the waitlist.
   2. A registered student **cancels** (`DELETE /events/{id}/register`).
 - "Override a waitlisted spot" = staff/admin raise the capacity. **No one is ever registered over capacity**, and capacity can't be set below the people already registered.
-- A student finds out they got a seat through `GET /events/{id}/register` (`registered` becomes `true`), and the event appears in their registered events. No notification is sent yet (see [[Open questions](https://claude.ai/chat/eca987cb-e3c1-4b91-aa32-d72c57d54f0a#open-questions)](#open-questions)).
+- - A student who gets a seat also gets the registration confirmation through Notifications, and `GET /events/{id}/register` shows `registered: true`. Notifications has no "you got a spot" template yet, so we use `registration` (see Open questions).
 - Handing out a seat locks the event row (`SELECT ... FOR UPDATE`), so a new registration can't take a seat ahead of the waitlist.
 
 ---
@@ -439,7 +408,7 @@ Errors unchanged from [[Interface contract v5]].
 |---|---|---|---|
 | **Shared Core** | `GET {SHARED_CORE_URL}/auth/validate` | Every protected request (`shared-core` mode) | `503 SERVICE_DOWN` |
 | **Shared Core** | `POST {SHARED_CORE_URL}/auth/login` *(new)* | `POST /session/login` (`shared-core` mode) | `503 SERVICE_DOWN` |
-| **Notifications** | *none right now* | Reminders are read by Notifications. `NotificationsClient` (`POST /api/notifications/template`) is kept for the coming registration confirmation and "you got a spot" messages | — |
+| **Notifications** | `POST {NOTIFICATIONS_URL}/api/notifications/template` with `{"templateId": "registration", "userId", "params": {"title", "date", "time", "link"}}` | After a registration is saved: `POST /events/{id}/register`, or a waitlisted student gets a seat. Sent only after the database commit | Registration still succeeds (`201`); we log a warning. 2 s timeout, no retry |
 
 ### Assumptions (no answer yet)
 
@@ -457,7 +426,7 @@ Errors unchanged from [[Interface contract v5]].
 |---|---|---|
 | `AUTH_MODE` | `fake` | `fake` or `shared-core` *(unchanged)* |
 | `SHARED_CORE_URL` | `http://localhost:8081` (Docker: `http://host.docker.internal:8081`) | Where Shared Core runs *(unchanged)* |
-| `NOTIFICATIONS_URL` *(new)* | `http://localhost:8082` (Docker: `http://host.docker.internal:8082`) | Where Notifications runs (for the coming confirmations) |
+| `NOTIFICATIONS_URL` *(new)* | `http://localhost:8082` (Docker: `http://host.docker.internal:8082`) | Where Notifications runs (registration confirmations) |
 | `VITE_DEV_TOKEN` (website build) | *(empty)* **changed** | Empty = start logged out and use the login bar. A test token (fake mode only) starts already logged in. Was `student-token` |
 
 ---
@@ -488,8 +457,7 @@ All additive: v8 callers keep working.
 | **Pagination:** every list also returns `data` + `total`, next to `items` + `totalCount` | Shared Core's `conventions.md` standard. `items`/`totalCount` stay until the Integration Sprint | Everyone; Tracker reads `items` today |
 | **Second path:** `GET /events/registered/{userId}`, same as `GET /users/{userId}/events/registered` | Shared Core's gateway owns `/users` | Tracker, Shared Core |
 | **CORS** for the Tracker's calendar page | Their page calls us from another origin | Tracker (waiting on their page's URL) |
-| Registration confirmation via `POST /api/notifications/template` (`registration`) | SOW: confirmation on registering | Notifications |
-| "You got a spot" message when someone moves off the waitlist (`waitlist_promoted` template) | MASON-18: "student can get an update on that waitlisted spot" | Notifications |
+| "You got a spot" message when someone moves off the waitlist (`waitlist_promoted` template) | Today a promoted student gets the registration message; we switch once Notifications adds the template | Notifications |
 | `GET /resources` live; student submit; staff approve (`pending` / `approved` / `rejected`) | Admin |
 | `PUT` / `DELETE /events/{id}` (staff or admin) | — | — |
 
