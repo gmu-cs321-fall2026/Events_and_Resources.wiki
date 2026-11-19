@@ -490,7 +490,7 @@ All additive: v8 callers keep working.
 | **CORS** for the Tracker's calendar page | Their page calls us from another origin | Tracker (waiting on their page's URL) |
 | Registration confirmation via `POST /api/notifications/template` (`registration`) | SOW: confirmation on registering | Notifications |
 | "You got a spot" message when someone moves off the waitlist (`waitlist_promoted` template) | MASON-18: "student can get an update on that waitlisted spot" | Notifications |
-| `GET /resources` live; student submit; staff approve (`pending` / `approved` / `rejected`) | MASON-7, MASON-11 | Admin |
+| `GET /resources` live; student submit; staff approve (`pending` / `approved` / `rejected`) | Admin |
 | `PUT` / `DELETE /events/{id}` (staff or admin) | — | — |
 
 ## Open questions
