@@ -824,16 +824,3 @@ Every error answers with `{"error": "...", "code": "...", "detail": "..."}`. `de
 | 503 | `SERVICE_DOWN` |
  
 ---
- 
-## Open questions
- 
-| Question | For |
-|---|---|
-| Will your moderation dashboard read `GET /resources?status=pending` and call `PUT /resources/{id}/status` (staff/admin token) when an admin decides? | Admin |
-| Should a student get a notification when their resource is approved or rejected? If so, which template? | Notifications |
-| Will you read `GET /registrations/reminders` on a timer? Which staff/admin token will you use? | Notifications |
-| Does your admin dashboard want waitlist numbers (e.g. waiting count per event) for reporting? | Admin |
-| When can your calendar switch to UUIDs, real tokens and our URL? What origin should our CORS allow? | Application Tracker |
-| When will the combined docker-compose exist, and what service names and ports should each team use? | Shared Core |
-| Notifications' real path is `/api/notifications/template`, but your docs list `/notifications/dispatch`. Which will the gateway route? | Shared Core, Notifications |
- 
