@@ -17,8 +17,8 @@ New: PUT /resources/{id}, DELETE /resources/{id}: edit / delete your own resourc
 New: GET /resources?status=pending\|approved\|rejected: the review queue, staff/admin only (MASON-11) | Additive
 New: PUT /resources/{id}/status: approve, deny or put back on hold, with an optional note (MASON-11) | Additive
 New error code: 409 NOT_PENDING | Additive
-Database: new columns on resource (UUID user_id, title, description, resource_type, industry, created_at, updated_at, reviewed_by, reviewed_at, review_note) | Internal, added automatically
-Dropped: PUT / DELETE /events/{id} and the waitlist_promoted message (both "planned" in v8, neither is a requirement) | Plan change, nothing to update
+Database: new columns on resource (UUID user_id, title, description, resource_type, industry, created_at, updated_at, reviewed_by, reviewed_at, review_note) | Internal
+Kept simple: a student who gets a seat from the waitlist (which is built) gets the normal registration confirmation. We won't add a separate "you got a spot" (waitlist_promoted) message| Plan change
 Website: navigation bar with Home / Events / Resources / Jobs & Internships tabs | Internal (no API change)
 
 
