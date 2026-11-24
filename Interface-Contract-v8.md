@@ -1,159 +1,203 @@
-<div class="application-main " data-commit-hovercards-enabled="" data-discussion-hovercards-enabled="" data-issue-and-pr-hovercards-enabled="" data-project-hovercards-enabled="" style="box-sizing: border-box; color: rgb(240, 246, 252); font-family: &quot;Mona Sans VF&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, &quot;Noto Sans Backtick Fix&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div itemscope="" itemtype="http://schema.org/SoftwareSourceCode" class="" style="box-sizing: border-box;"><main id="js-repo-pjax-container" style="box-sizing: border-box; display: block;"><turbo-frame id="repo-content-turbo-frame" target="_top" data-turbo-action="advance" class="" style="box-sizing: border-box; display: block;"><div id="repo-content-pjax-container" class="repository-content " style="box-sizing: border-box;"><div class="clearfix container-xl tmp-px-5 tmp-mt-4 page" data-hpc="true" id="wiki-wrapper" style="box-sizing: border-box; max-width: 1280px; margin-left: auto; margin-right: auto; margin-top: 24px !important; padding-right: 32px !important; padding-left: 32px !important;"><div id="wiki-content" class="tmp-mt-4" style="box-sizing: border-box; margin-top: 24px !important;"><div data-view-component="true" class="Layout Layout--flowRow-until-md Layout--sidebarPosition-end Layout--sidebarPosition-flowRow-end" style="box-sizing: border-box; --Layout-sidebar-width: 296px; --Layout-gutter: 24px; display: grid; grid-auto-flow: column; grid-template-columns: minmax(0px, calc(100% - 320px)) 0px auto; gap: 24px;"><div data-view-component="true" class="Layout-main" style="box-sizing: border-box; min-width: 0px; grid-column: 1;"><div id="wiki-body" class="gollum-markdown-content" style="box-sizing: border-box;"><div class="markdown-body" style="box-sizing: border-box; font-family: &quot;Mona Sans VF&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, &quot;Noto Sans Backtick Fix&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; overflow-wrap: break-word; font-size: 16px; line-height: 1.5;"><div class="markdown-heading" style="box-sizing: border-box; margin-top: 0px !important; position: relative;"><h1 class="heading-element" style="box-sizing: border-box; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; font-size: 2em; font-weight: 600; line-height: 1.25; border-bottom: 0.666667px solid rgba(61, 68, 77, 0.7); padding-bottom: 0.3em;">Subsystem 3 — Interface Contract v8</h1><a id="user-content-subsystem-3--interface-contract-v8" class="anchor" aria-label="Permalink: Subsystem 3 — Interface Contract v8" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#subsystem-3--interface-contract-v8" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; float: left; padding-right: 4px; margin: auto; line-height: 1; text-underline-offset: 0.2rem; border-radius: 6px; opacity: 0; justify-content: center; align-items: center; width: 28px; height: 28px; display: flex; position: absolute; top: 25.125px; left: -28px; transform: translateY(calc(-50% - 0.3rem));"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px;"><strong style="box-sizing: border-box; font-weight: 600;">Subsystem:</strong> Career Events &amp; Resources <strong style="box-sizing: border-box; font-weight: 600;">Version:</strong> v8 (Sprint 5) · <strong style="box-sizing: border-box; font-weight: 600;">Last updated:</strong> 2026-11-19 <strong style="box-sizing: border-box; font-weight: 600;">Repo:</strong> <code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px; margin: 0px; padding: 0.2em 0.4em;">gmu-cs321-fall2026/Events_and_Resources</code> · matches <code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px; margin: 0px; padding: 0.2em 0.4em;">main</code> at PR #34 (keyword search: branch <code style="box-sizing: border-box; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-size: 13.6px; tab-size: 4; white-space: break-spaces; background-color: rgba(101, 108, 118, 0.2); border-radius: 6px; margin: 0px; padding: 0.2em 0.4em;">Cindy</code>)</p><blockquote style="box-sizing: border-box; margin: 0px 0px 16px; color: rgb(145, 152, 161); border-left: 4px solid rgb(61, 68, 77); padding: 0px 1em;"><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px;">Any change to this page is posted here within 48 hours. v8 follows <a class="internal present" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v6" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">Interface Contract v6</a> (there was no published v7). Full details of anything marked <em style="box-sizing: border-box;">(unchanged)</em> are in <a class="internal present" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v6" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">Interface Contract v6</a>, <a class="internal present" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-contract-v5" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">Interface contract v5</a> and <a class="internal present" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v4" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: underline; text-underline-offset: 0.2rem;">Interface Contract v4</a>.</p></blockquote><div class="markdown-heading" style="box-sizing: border-box; position: relative;"><h2 class="heading-element" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: 600; line-height: 1.25; border-bottom: 0.666667px solid rgba(61, 68, 77, 0.7); padding-bottom: 0.3em;">What changed since v6</h2><a id="user-content-what-changed-since-v6" class="anchor" aria-label="Permalink: What changed since v6" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#what-changed-since-v6" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; float: left; padding-right: 4px; margin: auto; line-height: 1; text-underline-offset: 0.2rem; border-radius: 6px; opacity: 0; justify-content: center; align-items: center; width: 28px; height: 28px; display: flex; position: absolute; top: 18.9271px; left: -28px; transform: translateY(calc(-50% - 0.3rem));"><svg data-component="Octicon" class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></div>
-Change | Type
--- | --
-New: POST /session/login: email + password → token (website login, works in both AUTH_MODEs) | Additive
-New: GET /session/me: who does this token belong to? → userId, roles, staff | Additive
-New: PUT /events/{id}/register/reminder: turn "remind me the day before" on/off | Additive
-New: GET /registrations/reminders: who turned on a reminder, for Notifications to read (staff/admin token) | Additive
-New: GET /users/me/events/registered: the logged-in user's own registered events, for the "My events" calendar | Additive
-New: POST /events/{id}/waitlist, DELETE /events/{id}/waitlist: join / leave the waitlist of a full event | Additive
-New: GET /events/{id}/waitlist, PUT /events/{id}/capacity: see the waitlist, change capacity; open seats go to the waitlist automatically, staff or admin | Additive
-New: GET /events?q=resume: keyword search in title, host, location, audience and category | Additive
-New: GET/POST /opportunities, GET/PUT/DELETE /opportunities/{id}: job and internship postings | Additive
-New fields remind, waitlisted, waitlistPosition in GET /events/{id}/register; remind in the POST /events/{id}/register response | Additive
-Behavior: cancelling a registration (DELETE /events/{id}/register) gives the freed seat to the first person on the waitlist | Behavior
-Behavior: registering (POST /events/{id}/register), or getting a seat from the waitlist, now sends a confirmation through Notifications. If Notifications is down, registering still works | Behavior
-New error codes: ALREADY_WAITLISTED, SPOTS_AVAILABLE (409), NOT_WAITLISTED (404) | Additive
-Database: registrations.remind column, new waitlist table (both added automatically) | Internal
-Website: login bar; staff buttons follow the user's real roles; Docker image starts logged out | Internal (no API change)
+# Subsystem 3 — Interface Contract v8
 
-</div><div id="wiki-footer" class="tmp-mt-5 Link--muted wiki-footer" style="box-sizing: border-box; color: rgb(145, 152, 161) !important; margin-top: 32px !important;"><a class="d-block tmp-p-3 Link--muted text-center border border-dashed rounded-2" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/_new?wiki%5Bname%5D=_Footer" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(145, 152, 161) !important; text-decoration: none; border: 0.666667px dashed rgb(61, 68, 77) !important; border-radius: 6px !important; text-align: center !important; display: block !important; padding: 16px !important;"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-plus mr-1 tmp-mr-1"><path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path></svg> Add a custom footer</a></div></div></div><div data-view-component="true" class="Layout-sidebar" style="box-sizing: border-box; width: 296px; grid-column: 2 / span 2; min-width: 0px;"><div class="wiki-rightbar" style="box-sizing: border-box;"><nav id="wiki-pages-box" class="tmp-mb-4 wiki-pages-box js-wiki-pages-box" aria-labelledby="wiki-pages-box-heading" style="box-sizing: border-box; display: block; margin-bottom: 24px !important;"><div class="Box Box--condensed color-shadow-small" style="box-sizing: border-box; box-shadow: rgba(1, 4, 9, 0.6) 0px 1px 1px 0px, rgba(1, 4, 9, 0.6) 0px 1px 3px 0px !important; background-color: rgb(13, 17, 23); border-color: rgb(61, 68, 77); border-style: solid; border-width: 0.666667px; border-radius: 6px; line-height: 1.25;"><div class="Box-header px-2 py-1 js-wiki-toggle-collapse" style="box-sizing: border-box; padding-inline: 8px; padding-block: 4px; padding: 8px 16px; margin: -1px -1px 0px; background-color: rgb(21, 27, 35); border-color: rgb(61, 68, 77); border-style: solid; border-width: 0.666667px; border-top-left-radius: 6px; border-top-right-radius: 6px; cursor: pointer;"><h2 class="Box-title d-flex flex-items-center" id="wiki-pages-box-heading" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px; font-size: 14px; font-weight: 600; align-items: center !important; display: flex !important;"><button id="icon-button-60c350d3-d62b-42da-a215-f181534b9907" aria-controls="wiki-pages-toc" aria-expanded="true" aria-labelledby="tooltip-6926fcc5-40b0-49a4-8221-d4f074b1211a" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--small js-wiki-sidebar-pages-toggle-chevron js-wiki-sidebar-pages-toggle-chevron-open" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 12px; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin: 0px; overflow: visible; text-transform: none; appearance: button; cursor: pointer; border-radius: 6px; min-width: 28px; height: 28px; padding: unset; color: rgb(145, 152, 161); text-align: center; user-select: none; background-color: initial; border: 0.666667px solid rgba(0, 0, 0, 0); transition: transform 0.25s ease-in-out; place-content: center; align-items: center; gap: 4px; flex-direction: row; display: inline-grid; position: relative; width: 28px; transform: rotate(0deg);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down Button-visual"></svg></button><span style="box-sizing: border-box;">Pages <span title="9" data-view-component="true" class="Counter Counter--primary" style="box-sizing: border-box; min-width: 20px; padding: 0px 6px; font-size: 12px; font-weight: 500; line-height: 18px; color: rgb(255, 255, 255); text-align: center; background-color: rgb(101, 108, 118); border: 0.666667px solid rgba(0, 0, 0, 0); border-radius: 2em; display: inline-block;">9</span></span></h2></div><div class=" js-wiki-sidebar-toggle-display" id="wiki-pages-toc" style="box-sizing: border-box;"><div class="filter-bar" style="box-sizing: border-box; padding: 8px; background-color: rgb(21, 27, 35); border-bottom: 0.666667px solid rgba(61, 68, 77, 0.7);"><input type="text" id="wiki-pages-filter" class="form-control input-sm input-block js-filterable-field" placeholder="Find a page or section…" aria-label="Find a page or section" autocomplete="off" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: 12px; line-height: 20px; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin: 0px; overflow: visible; color: rgb(240, 246, 252); vertical-align: middle; background-color: rgb(13, 17, 23); border: 0.666667px solid rgb(61, 68, 77); box-shadow: rgba(1, 4, 9, 0.24) 0px 1px 0px 0px inset; background-position: right 8px center; background-repeat: no-repeat; border-radius: 6px; padding: 3px 12px; transition: color 80ms cubic-bezier(0.33, 1, 0.68, 1), background-color 80ms cubic-bezier(0.33, 1, 0.68, 1), box-shadow 80ms cubic-bezier(0.33, 1, 0.68, 1), border-color 80ms cubic-bezier(0.33, 1, 0.68, 1); min-height: 28px; width: 278.667px; display: block;"></div><ul class="m-0 p-0 list-style-none" data-filterable-for="wiki-pages-filter" data-filterable-type="substring" data-pjax="" style="box-sizing: border-box; margin-top: 0px !important; margin-bottom: 0px; padding: 0px !important; margin-right: 0px !important; margin-left: 0px !important; list-style: none !important;"><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(0, 0, 0, 0); list-style-type: none; border-top-left-radius: 6px; border-top-right-radius: 6px;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Home" aria-expanded="true" aria-controls="Home-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down js-wiki-sidebar-toc-toggle-chevron js-wiki-sidebar-toc-toggle-chevron-open js-wiki-sidebar-toc-toggle-chevron js-wiki-sidebar-toc-spinner mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Home</div></a></div><div id="Home-table-of-contents" class=" js-wiki-sidebar-toc-container" style="box-sizing: border-box;"><ul class="list-style-none tmp-mx-4 px-1" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px; padding-inline: 4px; padding-right: 4px !important; padding-left: 4px !important; list-style: none !important; margin-right: 24px !important; margin-left: 24px !important;"><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 12px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#subsystem-3--interface-contract-v8" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Subsystem 3 — Interface Contract v8</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#what-changed-since-v6" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">What changed since v6</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#status-at-a-glance" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Status at a glance</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#authentication" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Authentication</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 36px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#auth_mode-unchanged-from-v6" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">AUTH_MODE(unchanged from v6)</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 36px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#test-users" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Test users</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-eventsq--keyword-search-new" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">GET /events?q= — keyword search (new)</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#post-sessionlogin--log-in-new" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">POST /session/login — log in (new)</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-sessionme--who-am-i-new" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">GET /session/me — who am I? (new)</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#put-eventsidregisterreminder--set-a-reminder-new" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">PUT /events/{id}/register/reminder — set a reminder (new)</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-registrationsreminders--who-wants-a-reminder-new" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">GET /registrations/reminders — who wants a reminder (new)</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-usersmeeventsregistered--my-registered-events" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">GET /users/me/events/registered — my registered events</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#how-the-waitlist-works" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">How the waitlist works</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#post-eventsidwaitlist--join-the-waitlist" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">POST /events/{id}/waitlist — join the waitlist</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#delete-eventsidwaitlist--leave-the-waitlist" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">DELETE /events/{id}/waitlist — leave the waitlist</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-eventsidwaitlist--see-an-events-waitlist" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">GET /events/{id}/waitlist — see an event's waitlist</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#put-eventsidcapacity--change-capacity" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">PUT /events/{id}/capacity — change capacity</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#opportunities--job-and-internship-posting" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">/opportunities — job and internship posting</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#changed-responses-additive" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Changed responses (additive)</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#calls-we-make-to-other-subsystems" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Calls we make to other subsystems</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 36px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#assumptions-no-answer-yet" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Assumptions (no answer yet)</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#settings" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Settings</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#errors-format-and-all-codes" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Errors: format and all codes</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#planned-changes-before-the-freeze" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Planned changes before the freeze</a></li><li class="my-2" style="box-sizing: border-box; margin-block: 8px; margin-top: 8px !important; margin-bottom: 8px !important; padding-left: 24px;"><a class="Link--primary" data-analytics-event="{&quot;category&quot;:&quot;Wiki&quot;,&quot;action&quot;:&quot;toc_click&quot;,&quot;label&quot;:null}" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#open-questions" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(240, 246, 252) !important; text-decoration: none;">Open questions</a></li></ul></div></div></li><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(61, 68, 77, 0.7); list-style-type: none;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Docker and Architecture" aria-expanded="false" aria-controls="Docker-and-Architecture-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Docker-and-Architecture" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Docker and Architecture</div></a></div></div></li><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(61, 68, 77, 0.7); list-style-type: none;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Interface Contract v1" aria-expanded="false" aria-controls="Interface-Contract-v1-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v1" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Interface Contract v1</div></a></div></div></li><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(61, 68, 77, 0.7); list-style-type: none;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Interface Contract v2" aria-expanded="false" aria-controls="Interface-Contract-v2-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v2" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Interface Contract v2</div></a></div></div></li><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(61, 68, 77, 0.7); list-style-type: none;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Interface Contract v3" aria-expanded="false" aria-controls="Interface-Contract-v3-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v3" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Interface Contract v3</div></a></div></div></li><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(61, 68, 77, 0.7); list-style-type: none;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Interface Contract v4" aria-expanded="false" aria-controls="Interface-Contract-v4-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v4" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Interface Contract v4</div></a></div></div></li><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(61, 68, 77, 0.7); list-style-type: none;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Interface contract v5" aria-expanded="false" aria-controls="Interface-contract-v5-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-contract-v5" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Interface contract v5</div></a></div></div></li><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(61, 68, 77, 0.7); list-style-type: none;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Interface Contract v6" aria-expanded="false" aria-controls="Interface-Contract-v6-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v6" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Interface Contract v6</div></a></div></div></li><li class="Box-row px-2 py-2" style="box-sizing: border-box; padding-inline: 8px; padding-block: 8px; padding: 8px 16px; margin-top: -1px; border-top: 0.666667px solid rgba(61, 68, 77, 0.7); list-style-type: none; border-bottom-right-radius: 6px; border-bottom-left-radius: 6px;"><div class="js-wiki-sidebar-page-container" style="box-sizing: border-box;"><div class="d-flex flex-items-start" style="box-sizing: border-box; align-items: flex-start !important; display: flex !important;"><button aria-label="Structure for Interface Contract v9" aria-expanded="false" aria-controls="Interface-Contract-v9-table-of-contents" type="button" data-view-component="true" class="p-2 mt-n1 mb-n1 ml-n1 btn btn-octicon js-wiki-sidebar-toc-toggle-chevron-button  Button--invisible Button--medium Button Button--invisible-noVisuals" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: 500; font-stretch: inherit; font-size: 14px; line-height: 1; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin-top: -4px !important; margin-right: 0px; margin-bottom: -4px !important; margin-left: -4px !important; overflow: visible; text-transform: none; appearance: none; cursor: pointer; border-radius: 6px; padding: 0px 12px; white-space: nowrap; vertical-align: middle; user-select: none; border: 0.666667px solid rgba(0, 0, 0, 0); display: inline-flex; position: relative; color: rgb(240, 246, 252); background: 0px 0px; box-shadow: none; transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; min-width: max-content; height: 32px; text-align: center; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row;"><span class="Button-content" style="box-sizing: border-box; flex: 1 0 auto; grid-template-columns: min-content minmax(0px, auto) min-content; grid-template-areas: &quot;leadingVisual text trailingVisual&quot;; place-content: center; align-items: center; display: grid;"><span class="Button-label" style="box-sizing: border-box; line-height: 1.5; white-space: nowrap; grid-area: text; color: rgb(240, 246, 252);"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down mr-0 tmp-mr-0"></svg></span></span></button><a href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v9" data-view-component="true" class="Truncate flex-1 py-1 text-bold Link" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(68, 147, 248); text-decoration: none; padding-block: 4px; flex-grow: 1 !important; flex-shrink: 1 !important; flex-basis: 0%; padding-top: 4px !important; padding-bottom: 4px !important; font-weight: 600 !important; min-width: 0px; max-width: 100%; display: inline-flex;"><div class="Truncate-text" style="box-sizing: border-box; text-overflow: ellipsis; white-space: nowrap; min-width: 1ch; max-width: fit-content; overflow: hidden;">Interface Contract v9</div></a></div></div></li></ul></div></div></nav><div class="tmp-mb-4" style="box-sizing: border-box; margin-bottom: 24px !important;"><a class="d-block tmp-p-3 Link--muted text-center border border-dashed rounded-2" href="https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/_new?wiki%5Bname%5D=_Sidebar" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(145, 152, 161) !important; text-decoration: none; border: 0.666667px dashed rgb(61, 68, 77) !important; border-radius: 6px !important; text-align: center !important; display: block !important; padding: 16px !important;"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-plus mr-1 tmp-mr-1"><path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path></svg> Add a custom sidebar</a></div><h3 class="h5 mt-0 mb-2" style="box-sizing: border-box; margin-top: 0px !important; margin-bottom: 8px !important; font-size: 14px !important; font-weight: 600 !important;">Clone this wiki locally</h3><div class="width-full input-group" style="box-sizing: border-box; display: table; width: 296px;"><input id="wiki-clone-url" type="text" data-autoselect="" class="form-control input-sm text-small color-fg-muted input-monospace" aria-label="Clone URL for this wiki" value="https://github.com/gmu-cs321-fall2026/Events_and_Resources.wiki.git" readonly="" style="box-sizing: border-box; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; font-size: 12px !important; line-height: 20px; font-family: &quot;Monaspace Neon&quot;, ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; margin: 0px; overflow: visible; color: rgb(145, 152, 161) !important; vertical-align: middle; background-color: rgb(13, 17, 23); border: 0.666667px solid rgb(61, 68, 77); box-shadow: rgba(1, 4, 9, 0.24) 0px 1px 0px 0px inset; background-position: right 8px center; background-repeat: no-repeat; border-radius: 6px 0px 0px 6px; padding: 3px 12px; transition: color 80ms cubic-bezier(0.33, 1, 0.68, 1), background-color 80ms cubic-bezier(0.33, 1, 0.68, 1), box-shadow 80ms cubic-bezier(0.33, 1, 0.68, 1), border-color 80ms cubic-bezier(0.33, 1, 0.68, 1); min-height: 28px; width: 263.333px; position: relative; display: table-cell;"><span class="input-group-button" style="box-sizing: border-box; display: table-cell; vertical-align: middle; width: 32.6667px;"><span data-view-component="true" style="box-sizing: border-box;"><clipboard-copy for="wiki-clone-url" aria-label="Copy to clipboard" type="button" data-view-component="true" class="rounded-left-0 border-left-0 Button--secondary Button--small Button" tabindex="0" role="button" style="box-sizing: border-box; appearance: button; border: 0.666667px solid rgb(61, 68, 77); border-radius: 6px; min-width: 28px; height: 28px; padding: 0px 8px; font-size: 12px; font-weight: 500; color: rgb(240, 246, 252); text-align: center; cursor: pointer; user-select: none; background-color: rgb(33, 40, 48); transition: color 0.08s cubic-bezier(0.65, 0, 0.35, 1), fill, background-color, border-color; justify-content: space-between; align-items: center; gap: 4px; flex-direction: row; display: inline-flex; position: relative; fill: rgb(145, 152, 161); box-shadow: none;"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-copy"></svg></clipboard-copy><div aria-live="polite" aria-atomic="true" class="sr-only" data-clipboard-copy-feedback="" style="box-sizing: border-box; width: 1px; height: 1px; clip-path: rect(0px 0px 0px 0px); overflow-wrap: normal; border: 0px; padding: 0px; position: absolute; overflow: hidden;"></div></span></span></div></div></div></div></div></div></div></turbo-frame></main></div></div><footer class="footer f6 color-fg-muted color-border-subtle tmp-pt-7 tmp-pb-6 p-responsive" role="contentinfo" style="box-sizing: border-box; display: block; color: rgb(145, 152, 161) !important; border-color: rgba(61, 68, 77, 0.7) !important; padding: 48px 16px 40px !important; font-size: 12px !important; font-family: &quot;Mona Sans VF&quot;, -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, &quot;Noto Sans Backtick Fix&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 class="sr-only" style="box-sizing: border-box; margin-top: 0px; margin-bottom: 0px; font-size: 24px; font-weight: 600; width: 1px; height: 1px; clip-path: rect(0px 0px 0px 0px); overflow-wrap: normal; border: 0px; padding: 0px; position: absolute; overflow: hidden;">Footer</h2><div class="d-flex flex-justify-center flex-items-center flex-column-reverse flex-lg-row flex-wrap flex-lg-nowrap" style="box-sizing: border-box; flex-flow: row !important; justify-content: center !important; align-items: center !important; display: flex !important;"><div class="d-flex flex-items-center flex-shrink-0 mx-2" style="box-sizing: border-box; margin-inline: 8px; align-items: center !important; flex-shrink: 0 !important; margin-right: 8px !important; margin-left: 8px !important; display: flex !important;"><a aria-label="GitHub Homepage" class="footer-octicon mr-2" href="https://github.com/" style="box-sizing: border-box; background-color: rgba(0, 0, 0, 0); color: rgb(145, 152, 161); text-decoration: none; margin-right: 8px !important; offset: 2px center;"><svg aria-hidden="true" data-component="Octicon" height="24" viewBox="0 0 24 24" version="1.1" width="24" data-view-component="true" class="octicon octicon-mark-github"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"></path></svg></a><span style="box-sizing: border-box;">© 2026 GitHub, Inc.</span></div></div></footer>Subsystem 3 — Interface Contract v8
-Subsystem: Career Events & Resources Version: v8 (Sprint 5) · Last updated: 2026-11-19 Repo: gmu-cs321-fall2026/Events_and_Resources · matches main at PR #34 (keyword search: branch Cindy)
+**Subsystem:** Career Events & Resources
+**Version:** v8 (Sprint 5) · **Last updated:** 2026-11-19
+**Repo:** `gmu-cs321-fall2026/Events_and_Resources` · matches `main` at PR #34 (keyword search: branch `Cindy`)
 
-Any change to this page is posted here within 48 hours. v8 follows [Interface Contract v6](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v6) (there was no published v7). Full details of anything marked (unchanged) are in [Interface Contract v6](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v6), [Interface contract v5](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-contract-v5) and [Interface Contract v4](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v4).
+> Any change to this page is posted here within 48 hours.
+> v8 follows [[Interface Contract v6]] (there was no published v7). Full details of anything marked *(unchanged)* are in [[Interface Contract v6]], [[Interface contract v5]] and [[Interface Contract v4]].
 
-What changed since v6
-Change	Type
-New: POST /session/login: email + password → token (website login, works in both AUTH_MODEs)	Additive
-New: GET /session/me: who does this token belong to? → userId, roles, staff	Additive
-New: PUT /events/{id}/register/reminder: turn "remind me the day before" on/off	Additive
-New: GET /registrations/reminders: who turned on a reminder, for Notifications to read (staff/admin token)	Additive
-New: GET /users/me/events/registered: the logged-in user's own registered events, for the "My events" calendar	Additive
-New: POST /events/{id}/waitlist, DELETE /events/{id}/waitlist: join / leave the waitlist of a full event	Additive
-New: GET /events/{id}/waitlist, PUT /events/{id}/capacity: see the waitlist, change capacity; open seats go to the waitlist automatically, staff or admin	Additive
-New: GET /events?q=resume: keyword search in title, host, location, audience and category	Additive
-New: GET/POST /opportunities, GET/PUT/DELETE /opportunities/{id}: job and internship postings	Additive
-New fields remind, waitlisted, waitlistPosition in GET /events/{id}/register; remind in the POST /events/{id}/register response	Additive
-Behavior: cancelling a registration (DELETE /events/{id}/register) gives the freed seat to the first person on the waitlist	Behavior
-Behavior: registering (POST /events/{id}/register), or getting a seat from the waitlist, now sends a confirmation through Notifications. If Notifications is down, registering still works	Behavior
-New error codes: ALREADY_WAITLISTED, SPOTS_AVAILABLE (409), NOT_WAITLISTED (404)	Additive
-Database: registrations.remind column, new waitlist table (both added automatically)	Internal
-Website: login bar; staff buttons follow the user's real roles; Docker image starts logged out	Internal (no API change)
-Nothing was removed or renamed, so v6 callers keep working. No other subsystem has to change anything for v8. Notifications: we post one message to you, the registration confirmation (POST /api/notifications/template, template registration). Reminders are still yours to read from GET /registrations/reminders.
+## What changed since v6
 
-Status at a glance
-Interface	Status
-GET /events (paging + filters), GET /events/{id}, POST /events	Built (main) (unchanged)
-GET /events?q= keyword search	Built (branch Cindy) (new)
-POST / DELETE / GET /events/{id}/register (with remind, waitlisted)	Built (main)
-PUT /events/{id}/register/reminder, GET /registrations/reminders	Built (main) (new)
-POST /session/login, GET /session/me	Built (main) (new)
-GET /users/{userId}/events/registered, GET /users/me/events/registered	Built (main)
-GET/POST /opportunities, GET/PUT/DELETE /opportunities/{id}	Built (main) (new)
-POST / DELETE / GET /events/{id}/waitlist, PUT /events/{id}/capacity	Built (main) (new)
-Real Shared Core login (AUTH_MODE=shared-core)	Built (main) (unchanged)
-GET /resources, student submissions	Coming soon
-Staff approval of student resources	Coming soon
-PUT / DELETE /events/{id}	Coming soon
-Registration confirmation via Notifications (also sent when someone gets a seat from the waitlist)	Built (new)
-Database: after pulling v8, restart the backend (docker compose up --build). schema.sql adds the remind column (ADD COLUMN IF NOT EXISTS) and the waitlist table (CREATE TABLE IF NOT EXISTS) by itself, so no need to recreate your database.	
-Authentication
-Protected requests send Authorization: Bearer <token>.
+| Change | Type |
+|---|---|
+| **New:** `POST /session/login`: email + password → token (website login, works in both `AUTH_MODE`s) | Additive |
+| **New:** `GET /session/me`: who does this token belong to? → `userId`, `roles`, `staff` | Additive |
+| **New:** `PUT /events/{id}/register/reminder`: turn "remind me the day before" on/off | Additive |
+| **New:** `GET /registrations/reminders`: who turned on a reminder, for Notifications to read (staff/admin token) | Additive |
+| **New:** `GET /users/me/events/registered`: the logged-in user's own registered events, for the "My events" calendar | Additive |
+| **New:** `POST /events/{id}/waitlist`, `DELETE /events/{id}/waitlist`: join / leave the waitlist of a full event | Additive |
+| **New:** `GET /events/{id}/waitlist`, `PUT /events/{id}/capacity`: see the waitlist, change capacity; open seats go to the waitlist automatically, staff or admin | Additive |
+| **New:** `GET /events?q=resume`: keyword search in title, host, location, audience and category | Additive |
+| **New:** `GET/POST /opportunities`, `GET/PUT/DELETE /opportunities/{id}`: job and internship postings | Additive |
+| **New fields** `remind`, `waitlisted`, `waitlistPosition` in `GET /events/{id}/register`; `remind` in the `POST /events/{id}/register` response | Additive |
+| **Behavior:** cancelling a registration (`DELETE /events/{id}/register`) gives the freed seat to the first person on the waitlist  | Behavior |
+| **Behavior:** registering (`POST /events/{id}/register`), or getting a seat from the waitlist, now sends a confirmation through Notifications. If Notifications is down, registering still works | Behavior |
+| **New error codes:** `ALREADY_WAITLISTED`, `SPOTS_AVAILABLE` (409), `NOT_WAITLISTED` (404) | Additive |
+| **Database:** `registrations.remind` column, new `waitlist` table (both added automatically) | Internal |
+| Website: login bar; staff buttons follow the user's real roles; Docker image starts **logged out** | Internal (no API change) |
 
-Endpoint	Who can call it
-GET /events, GET /events/{id}	Anyone, no token needed
-GET /opportunities, GET /opportunities/{id} (new)	Anyone, no token needed
-POST /session/login (new)	Anyone (this is how you get a token)
-GET /session/me (new)	Any logged-in user
-POST /events/{id}/register	Any logged-in user
-DELETE /events/{id}/register, GET /events/{id}/register	Any logged-in user (only their own registration)
-PUT /events/{id}/register/reminder (new)	Any logged-in user (only their own registration)
-POST /events/{id}/waitlist, DELETE /events/{id}/waitlist (new)	Any logged-in user (only themselves)
-GET /users/me/events/registered (new)	Any logged-in user (their own list)
-GET /users/{userId}/events/registered	The user themselves; staff/admin for anyone
-GET /events/{id}/waitlist (new)	staff or admin (not public, even though it's a GET)
-PUT /events/{id}/capacity (new)	staff or admin
-GET /registrations/reminders (new)	staff or admin (Notifications calls it with a staff/admin token)
-POST /events, PUT / DELETE /events/{id} (coming soon)	staff or admin
-POST /opportunities, PUT / DELETE /opportunities/{id} (new)	staff or admin
-AUTH_MODE (unchanged from v6)
-AUTH_MODE	Tokens are checked with	Logins (POST /session/login) go to
-fake (default)	The 4 test tokens below	Our own FakeLoginClient (the 4 seed users)
-shared-core	Shared Core's GET {SHARED_CORE_URL}/auth/validate	Shared Core's POST {SHARED_CORE_URL}/auth/login
-Test users
+**Nothing was removed or renamed**, so v6 callers keep working. **No other subsystem has to change anything for v8.**
+**Notifications:** we post one message to you, the registration confirmation (`POST /api/notifications/template`, template `registration`). Reminders are still yours to read from `GET /registrations/reminders`.
+
+---
+
+## Status at a glance
+
+| Interface | Status |
+|---|---|
+| `GET /events` (paging + filters), `GET /events/{id}`, `POST /events` | **Built** (`main`) *(unchanged)* |
+| `GET /events?q=` keyword search | **Built** (branch `Cindy`) *(new)* |
+| `POST` / `DELETE` / `GET /events/{id}/register` (with `remind`, `waitlisted`) | **Built** (`main`) |
+| `PUT /events/{id}/register/reminder`, `GET /registrations/reminders` | **Built** (`main`) *(new)* |
+| `POST /session/login`, `GET /session/me` | **Built** (`main`) *(new)* |
+| `GET /users/{userId}/events/registered`, `GET /users/me/events/registered` | **Built** (`main`) |
+| `GET/POST /opportunities`, `GET/PUT/DELETE /opportunities/{id}` | **Built** (`main`) *(new)* |
+| `POST` / `DELETE` / `GET /events/{id}/waitlist`, `PUT /events/{id}/capacity` | **Built** (`main`) *(new)* |
+| Real Shared Core login (`AUTH_MODE=shared-core`) | **Built** (`main`) *(unchanged)* |
+| `GET /resources`, student submissions | **Coming soon** |
+| Staff approval of student resources | **Coming soon** |
+| `PUT` / `DELETE /events/{id}` | **Coming soon** |
+| Registration confirmation via Notifications (also sent when someone gets a seat from the waitlist) | **Built**  *(new)* |
+**Database:** after pulling v8, restart the backend (`docker compose up --build`). `schema.sql` adds the `remind` column (`ADD COLUMN IF NOT EXISTS`) and the `waitlist` table (`CREATE TABLE IF NOT EXISTS`) by itself, so **no need to recreate your database**.
+
+---
+
+## Authentication
+
+Protected requests send `Authorization: Bearer <token>`.
+
+| Endpoint | Who can call it |
+|---|---|
+| `GET /events`, `GET /events/{id}` | **Anyone**, no token needed |
+| `GET /opportunities`, `GET /opportunities/{id}` *(new)* | **Anyone**, no token needed |
+| `POST /session/login` *(new)* | **Anyone** (this is how you get a token) |
+| `GET /session/me` *(new)* | Any **logged-in** user |
+| `POST /events/{id}/register` | Any **logged-in** user |
+| `DELETE /events/{id}/register`, `GET /events/{id}/register` | Any **logged-in** user (only **their own** registration) |
+| `PUT /events/{id}/register/reminder` *(new)* | Any **logged-in** user (only **their own** registration) |
+| `POST /events/{id}/waitlist`, `DELETE /events/{id}/waitlist` *(new)* | Any **logged-in** user (only **themselves**) |
+| `GET /users/me/events/registered` *(new)* | Any **logged-in** user (their own list) |
+| `GET /users/{userId}/events/registered` | The user **themselves**; **staff/admin** for anyone |
+| `GET /events/{id}/waitlist` *(new)* | **staff** or **admin** (not public, even though it's a GET) |
+| `PUT /events/{id}/capacity` *(new)* | **staff** or **admin** |
+| `GET /registrations/reminders` *(new)* | **staff** or **admin** (Notifications calls it with a staff/admin token) |
+| `POST /events`, `PUT` / `DELETE /events/{id}` *(coming soon)* | **staff** or **admin** |
+| `POST /opportunities`, `PUT` / `DELETE /opportunities/{id}` *(new)* | **staff** or **admin** |
+
+### `AUTH_MODE` *(unchanged from v6)*
+
+| `AUTH_MODE` | Tokens are checked with | Logins (`POST /session/login`) go to |
+|---|---|---|
+| `fake` (default) | The 4 test tokens below | Our own `FakeLoginClient` (the 4 seed users) |
+| `shared-core` | Shared Core's `GET {SHARED_CORE_URL}/auth/validate` | Shared Core's `POST {SHARED_CORE_URL}/auth/login` |
+
+### Test users
+
 Same UUIDs, roles and password as Shared Core's seed users, so logging in works the same way in both modes.
 
-Email	Password	Test token (fake mode)	userId	Roles
-[jdoe@gmu.edu](mailto:jdoe@gmu.edu)	ChangeMe123!	student-token	00000000-0000-0000-0000-000000000003	student
-[grad@gmu.edu](mailto:grad@gmu.edu)	ChangeMe123!	student2-token	00000000-0000-0000-0000-000000000004	student, mentor
-[staff@gmu.edu](mailto:staff@gmu.edu)	ChangeMe123!	staff-token	00000000-0000-0000-0000-000000000002	staff
-[admin@gmu.edu](mailto:admin@gmu.edu)	ChangeMe123!	admin-token	00000000-0000-0000-0000-000000000001	admin
-GET /events?q= — keyword search (new)
-Same endpoint, paging, response and errors as in [Interface Contract v6](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v6), with one more optional filter:
+| Email | Password | Test token (`fake` mode) | `userId` | Roles |
+|---|---|---|---|---|
+| jdoe@gmu.edu | `ChangeMe123!` | `student-token` | `00000000-0000-0000-0000-000000000003` | `student` |
+| grad@gmu.edu | `ChangeMe123!` | `student2-token` | `00000000-0000-0000-0000-000000000004` | `student`, `mentor` |
+| staff@gmu.edu | `ChangeMe123!` | `staff-token` | `00000000-0000-0000-0000-000000000002` | `staff` |
+| admin@gmu.edu | `ChangeMe123!` | `admin-token` | `00000000-0000-0000-0000-000000000001` | `admin` |
 
-Query param	Example	What it does
-q	?q=resume	Events with the word in the title, host, location, audience or category. Works together with the other filters (from, to, category, audience, format)
-POST /session/login — log in (new)
-Method	POST
-Auth required	No
-Body	{"email": "staff@gmu.edu", "password": "ChangeMe123!"}
-Our website logs in here instead of calling Shared Core directly: in Docker the website is served by our backend, which already knows SHARED_CORE_URL. The password is passed on once and never saved or logged. The path is /session, not /auth, because Shared Core owns /auth/* in the gateway.
+---
 
-Response 200 OK, the same shape as Shared Core's POST /auth/login:
+## `GET /events?q=` — keyword search *(new)*
 
+Same endpoint, paging, response and errors as in [[Interface Contract v6]], with one more optional filter:
+
+| Query param | Example | What it does |
+|---|---|---|
+| `q` | `?q=resume` | Events with the word in the title, host, location, audience or category. Works together with the other filters (`from`, `to`, `category`, `audience`, `format`) |
+
+---
+
+## `POST /session/login` — log in *(new)*
+
+| | |
+|---|---|
+| **Method** | POST |
+| **Auth required** | No |
+| **Body** | `{"email": "staff@gmu.edu", "password": "ChangeMe123!"}` |
+
+Our website logs in here instead of calling Shared Core directly: in Docker the website is served by our backend, which already knows `SHARED_CORE_URL`. The password is passed on once and never saved or logged. The path is `/session`, not `/auth`, because Shared Core owns `/auth/*` in the gateway.
+
+**Response `200 OK`**, the same shape as Shared Core's `POST /auth/login`:
+```json
 { "token": "eyJhbGciOi...", "expiresIn": 3600 }
-In fake mode, token is one of the test tokens (e.g. staff-token).
+```
+In `fake` mode, `token` is one of the test tokens (e.g. `staff-token`).
 
-Status	code	When
-400	VALIDATION_ERROR	email or password missing or blank
-400	INVALID_JSON	The body isn't valid JSON
-401	UNAUTHORIZED	Wrong email or password (the message never says which)
-403	ACCOUNT_SUSPENDED	(shared-core mode) the account is suspended
-503	SERVICE_DOWN	(shared-core mode) Shared Core didn't answer within 2 seconds, or answered with an error
-GET /session/me — who am I? (new)
-Method	GET
-Auth required	Any logged-in user
+| Status | `code` | When |
+|---|---|---|
+| 400 | `VALIDATION_ERROR` | `email` or `password` missing or blank |
+| 400 | `INVALID_JSON` | The body isn't valid JSON |
+| 401 | `UNAUTHORIZED` | Wrong email or password (the message never says which) |
+| 403 | `ACCOUNT_SUSPENDED` | *(shared-core mode)* the account is suspended |
+| 503 | `SERVICE_DOWN` | *(shared-core mode)* Shared Core didn't answer within 2 seconds, or answered with an error |
+
+---
+
+## `GET /session/me` — who am I? *(new)*
+
+| | |
+|---|---|
+| **Method** | GET |
+| **Auth required** | Any logged-in user |
+
 The website calls this right after logging in, to know which buttons to show. Showing or hiding a button is only a convenience: every staff-only endpoint still checks the role itself.
 
-Response 200 OK
-
+**Response `200 OK`**
+```json
 { "userId": "00000000-0000-0000-0000-000000000002", "roles": ["staff"], "staff": true }
-staff is true for the staff or admin role.
+```
+`staff` is `true` for the `staff` **or** `admin` role.
 
-Status	code	When
-401	UNAUTHORIZED	No, invalid or expired token
-403	ACCOUNT_SUSPENDED	(shared-core mode) suspended account
-503	SERVICE_DOWN	(shared-core mode) Shared Core didn't answer
-PUT /events/{id}/register/reminder — set a reminder (new)
-Method	PUT
-Auth required	Any logged-in user
-Path param	id: the event's id (integer)
-Body	{"remind": true} to turn the reminder on, {"remind": false} to turn it off
-The user comes from the token, so you can only change your own reminder. New registrations start with the reminder off. This only saves the choice; Notifications sends the reminder (see GET /registrations/reminders).
+| Status | `code` | When |
+|---|---|---|
+| 401 | `UNAUTHORIZED` | No, invalid or expired token |
+| 403 | `ACCOUNT_SUSPENDED` | *(shared-core mode)* suspended account |
+| 503 | `SERVICE_DOWN` | *(shared-core mode)* Shared Core didn't answer |
 
-Response 200 OK, the updated status (same shape as GET /events/{id}/register):
+---
 
+## `PUT /events/{id}/register/reminder` — set a reminder *(new)*
+
+| | |
+|---|---|
+| **Method** | PUT |
+| **Auth required** | Any logged-in user |
+| **Path param** | `id`: the event's id (integer) |
+| **Body** | `{"remind": true}` to turn the reminder on, `{"remind": false}` to turn it off |
+
+The user comes from the token, so you can only change **your own** reminder. New registrations start with the reminder **off**. This only saves the choice; Notifications sends the reminder (see `GET /registrations/reminders`).
+
+**Response `200 OK`**, the updated status (same shape as `GET /events/{id}/register`):
+```json
 { "eventId": 3, "registered": true, "registeredAt": "2026-10-30T17:05:12", "remind": true,
   "waitlisted": false, "waitlistPosition": null }
-Status	code	When
-400	VALIDATION_ERROR	remind missing from the body, or id isn't a number
-400	INVALID_JSON	The body isn't valid JSON
-401	UNAUTHORIZED	No or invalid token
-403	ACCOUNT_SUSPENDED	(shared-core mode) suspended account
-404	NOT_FOUND	No event with that id
-404	NOT_REGISTERED	You aren't registered for this event
-503	SERVICE_DOWN	(shared-core mode) Shared Core didn't answer
-GET /registrations/reminders — who wants a reminder (new)
+```
+
+| Status | `code` | When |
+|---|---|---|
+| 400 | `VALIDATION_ERROR` | `remind` missing from the body, or `id` isn't a number |
+| 400 | `INVALID_JSON` | The body isn't valid JSON |
+| 401 | `UNAUTHORIZED` | No or invalid token |
+| 403 | `ACCOUNT_SUSPENDED` | *(shared-core mode)* suspended account |
+| 404 | `NOT_FOUND` | No event with that `id` |
+| 404 | `NOT_REGISTERED` | You aren't registered for this event |
+| 503 | `SERVICE_DOWN` | *(shared-core mode)* Shared Core didn't answer |
+
+---
+
+## `GET /registrations/reminders` — who wants a reminder *(new)*
+
 Notifications reads this list, decides when to send each reminder, and remembers which ones it already sent.
 
-Method	GET
-Auth required	staff or admin
-Query	from, to: YYYY-MM-DDTHH:mm in GMU time (America/New_York). Left out: from = now, to = from + 24 hours. page (default 1), pageSize (default 20, max 50)
-Sorting	Soonest event first
-Example: GET /registrations/reminders?from=2026-11-20T09:00&to=2026-11-21T09:00
+| | |
+|---|---|
+| **Method** | GET |
+| **Auth required** | staff or admin |
+| **Query** | `from`, `to`: `YYYY-MM-DDTHH:mm` in GMU time (`America/New_York`). Left out: `from` = now, `to` = `from` + 24 hours. `page` (default 1), `pageSize` (default 20, max 50) |
+| **Sorting** | Soonest event first |
 
-Response 200 OK: students who turned the reminder on, for events starting between from and to:
+Example: `GET /registrations/reminders?from=2026-11-20T09:00&to=2026-11-21T09:00`
 
+**Response `200 OK`**: students who turned the reminder **on**, for events starting between `from` and `to`:
+```json
 {
   "items": [
     { "registrationId": 41, "userId": "00000000-0000-0000-0000-000000000003",
@@ -162,67 +206,107 @@ Response 200 OK: students who turned the reminder on, for events starting betwee
   ],
   "page": 1, "pageSize": 20, "totalCount": 1
 }
-registrationId is unique per student + event, so Notifications can use it to avoid sending the same reminder twice.
-date and time use the same format as our Event object, in GMU local time.
-A student who turns the reminder off disappears from the list.
-Status	code	When
-400	VALIDATION_ERROR	from/to not YYYY-MM-DDTHH:mm, to before from, or page/pageSize out of range
-401	UNAUTHORIZED	No or invalid token
-403	FORBIDDEN	Not staff or admin
-GET /users/me/events/registered — my registered events
-Method	GET
-Auth required	Any logged-in user
-Query	page (default 1), pageSize (default 20, max 50)
-The same list as GET /users/{userId}/events/registered, but the user comes from the token, so the website doesn't need to know its own userId. Used by the My events switch on our calendar.
+```
+- `registrationId` is unique per student + event, so Notifications can use it to avoid sending the same reminder twice.
+- `date` and `time` use the same format as our Event object, in GMU local time.
+- A student who turns the reminder off disappears from the list.
 
-Response 200 OK: { "items": [...], "page", "pageSize", "totalCount" }, items in the same shape as GET /users/{userId}/events/registered (including date, time, registeredAt).
+| Status | `code` | When |
+|---|---|---|
+| 400 | `VALIDATION_ERROR` | `from`/`to` not `YYYY-MM-DDTHH:mm`, `to` before `from`, or `page`/`pageSize` out of range |
+| 401 | `UNAUTHORIZED` | No or invalid token |
+| 403 | `FORBIDDEN` | Not staff or admin |
 
-Status	code	When
-400	VALIDATION_ERROR	page or pageSize out of range
-401	UNAUTHORIZED	No or invalid token
-How the waitlist works
-An event with capacity > 0 is full when registeredCount >= capacity. capacity 0 means unlimited, and an unlimited event never has a waitlist.
-When POST /events/{id}/register answers 409 EVENT_FULL, the student can join the waitlist with POST /events/{id}/waitlist.
-People get seats first come, first served (in the order they joined).
-A seat opens in two ways, and the first person in line is registered automatically, with no extra step:
-Staff/admin raise the capacity (PUT /events/{id}/capacity), e.g. 30 → 35 lets in up to 5 people from the waitlist.
-A registered student cancels (DELETE /events/{id}/register).
-"Override a waitlisted spot" = staff/admin raise the capacity. No one is ever registered over capacity, and capacity can't be set below the people already registered.
-A student who gets a seat also gets the registration confirmation through Notifications, and GET /events/{id}/register shows registered: true. Notifications has no "you got a spot" template yet, so we use registration (see Open questions).
-Handing out a seat locks the event row (SELECT ... FOR UPDATE), so a new registration can't take a seat ahead of the waitlist.
-POST /events/{id}/waitlist — join the waitlist
-Method	POST
-Auth required	Any logged-in user
-Path param	id: the event's id (integer)
-Body	none
-Response 201 Created, the user's status (same shape as GET /events/{id}/register):
+---
 
+## `GET /users/me/events/registered` — my registered events
+
+| | |
+|---|---|
+| **Method** | GET |
+| **Auth required** | Any logged-in user |
+| **Query** | `page` (default 1), `pageSize` (default 20, max 50) |
+
+The same list as `GET /users/{userId}/events/registered`, but the user comes from the token, so the website doesn't need to know its own `userId`. Used by the **My events** switch on our calendar.
+
+**Response `200 OK`**: `{ "items": [...], "page", "pageSize", "totalCount" }`, items in the same shape as `GET /users/{userId}/events/registered` (including `date`, `time`, `registeredAt`).
+
+| Status | `code` | When |
+|---|---|---|
+| 400 | `VALIDATION_ERROR` | `page` or `pageSize` out of range |
+| 401 | `UNAUTHORIZED` | No or invalid token |
+
+---
+
+## How the waitlist works
+
+- An event with `capacity > 0` is **full** when `registeredCount >= capacity`. `capacity` 0 means unlimited, and an unlimited event never has a waitlist.
+- When `POST /events/{id}/register` answers `409 EVENT_FULL`, the student can join the waitlist with `POST /events/{id}/waitlist`.
+- People get seats **first come, first served** (in the order they joined).
+- **A seat opens in two ways**, and the first person in line is registered **automatically**, with no extra step:
+  1. Staff/admin **raise the capacity** (`PUT /events/{id}/capacity`), e.g. 30 → 35 lets in up to 5 people from the waitlist.
+  2. A registered student **cancels** (`DELETE /events/{id}/register`).
+- "Override a waitlisted spot" = staff/admin raise the capacity. **No one is ever registered over capacity**, and capacity can't be set below the people already registered.
+- - A student who gets a seat also gets the registration confirmation through Notifications, and `GET /events/{id}/register` shows `registered: true`. Notifications has no "you got a spot" template yet, so we use `registration` (see Open questions).
+- Handing out a seat locks the event row (`SELECT ... FOR UPDATE`), so a new registration can't take a seat ahead of the waitlist.
+
+---
+
+## `POST /events/{id}/waitlist` — join the waitlist
+
+| | |
+|---|---|
+| **Method** | POST |
+| **Auth required** | Any logged-in user |
+| **Path param** | `id`: the event's id (integer) |
+| **Body** | none |
+
+**Response `201 Created`**, the user's status (same shape as `GET /events/{id}/register`):
+```json
 { "eventId": 3, "registered": false, "registeredAt": null, "remind": false,
   "waitlisted": true, "waitlistPosition": 1 }
-Status	code	When
-400	VALIDATION_ERROR	id isn't a number
-401	UNAUTHORIZED	No or invalid token
-404	NOT_FOUND	No event with that id
-409	ALREADY_REGISTERED	You're already registered for this event
-409	ALREADY_WAITLISTED	You're already on this event's waitlist
-409	SPOTS_AVAILABLE	The event isn't full (or is unlimited): register instead
-DELETE /events/{id}/waitlist — leave the waitlist
-Method	DELETE
-Auth required	Any logged-in user
-Path param	id: the event's id (integer)
-Response 204 No Content. Everyone behind you moves up one place.
+```
 
-Status	code	When
-401	UNAUTHORIZED	No or invalid token
-404	NOT_FOUND	No event with that id
-404	NOT_WAITLISTED	You aren't on the waitlist. This also happens if you were just given a seat, so check GET /events/{id}/register
-GET /events/{id}/waitlist — see an event's waitlist
-Method	GET
-Auth required	staff or admin
-Path param	id: the event's id (integer)
-Sorting	First in line first (position 1, 2, 3…)
-Response 200 OK
+| Status | `code` | When |
+|---|---|---|
+| 400 | `VALIDATION_ERROR` | `id` isn't a number |
+| 401 | `UNAUTHORIZED` | No or invalid token |
+| 404 | `NOT_FOUND` | No event with that `id` |
+| 409 | `ALREADY_REGISTERED` | You're already registered for this event |
+| 409 | `ALREADY_WAITLISTED` | You're already on this event's waitlist |
+| 409 | `SPOTS_AVAILABLE` | The event isn't full (or is unlimited): register instead |
 
+---
+
+## `DELETE /events/{id}/waitlist` — leave the waitlist
+
+| | |
+|---|---|
+| **Method** | DELETE |
+| **Auth required** | Any logged-in user |
+| **Path param** | `id`: the event's id (integer) |
+
+**Response `204 No Content`.** Everyone behind you moves up one place.
+
+| Status | `code` | When |
+|---|---|---|
+| 401 | `UNAUTHORIZED` | No or invalid token |
+| 404 | `NOT_FOUND` | No event with that `id` |
+| 404 | `NOT_WAITLISTED` | You aren't on the waitlist. This also happens if you were **just given a seat**, so check `GET /events/{id}/register` |
+
+---
+
+## `GET /events/{id}/waitlist` — see an event's waitlist
+
+| | |
+|---|---|
+| **Method** | GET |
+| **Auth required** | staff or admin |
+| **Path param** | `id`: the event's id (integer) |
+| **Sorting** | First in line first (`position` 1, 2, 3…) |
+
+**Response `200 OK`**
+```json
 {
   "eventId": 3,
   "capacity": 30,
@@ -233,26 +317,36 @@ Response 200 OK
   ],
   "justAccepted": []
 }
-Not paginated: one event's waitlist is short, and staff need the whole line in order.
-Only userId (Shared Core's UUID). Names and emails live in Shared Core.
-justAccepted is always [] here (it's filled by PUT /events/{id}/capacity).
-Empty waitlist → "waitlist": [], still 200.
-Status	code	When
-400	VALIDATION_ERROR	id isn't a number
-401	UNAUTHORIZED	No or invalid token
-403	FORBIDDEN	A student
-404	NOT_FOUND	No event with that id
-PUT /events/{id}/capacity — change capacity
-Method	PUT
-Auth required	staff or admin
-Path param	id: the event's id (integer)
-Body	{"capacity": 35}. 0 = unlimited (lets everyone on the waitlist in)
+```
+- Not paginated: one event's waitlist is short, and staff need the whole line in order.
+- Only `userId` (Shared Core's UUID). Names and emails live in Shared Core.
+- `justAccepted` is always `[]` here (it's filled by `PUT /events/{id}/capacity`).
+- Empty waitlist → `"waitlist": []`, still `200`.
+
+| Status | `code` | When |
+|---|---|---|
+| 400 | `VALIDATION_ERROR` | `id` isn't a number |
+| 401 | `UNAUTHORIZED` | No or invalid token |
+| 403 | `FORBIDDEN` | A student |
+| 404 | `NOT_FOUND` | No event with that `id` |
+
+---
+
+## `PUT /events/{id}/capacity` — change capacity
+
+| | |
+|---|---|
+| **Method** | PUT |
+| **Auth required** | staff or admin |
+| **Path param** | `id`: the event's id (integer) |
+| **Body** | `{"capacity": 35}`. `0` = unlimited (lets **everyone** on the waitlist in) |
+
 After saving, every open seat goes to the next person in line, in one transaction.
 
-Response 200 OK: the updated waitlist (same shape as GET /events/{id}/waitlist). justAccepted lists who just moved from the waitlist into a seat, in order.
+**Response `200 OK`**: the updated waitlist (same shape as `GET /events/{id}/waitlist`). `justAccepted` lists who just moved from the waitlist into a seat, in order.
 
-Example: capacity 30, 30 registered, 1 person waiting. Send {"capacity": 35}:
-
+Example: capacity 30, 30 registered, 1 person waiting. Send `{"capacity": 35}`:
+```json
 {
   "eventId": 3,
   "capacity": 35,
@@ -260,120 +354,123 @@ Example: capacity 30, 30 registered, 1 person waiting. Send {"capacity": 35}:
   "waitlist": [],
   "justAccepted": ["00000000-0000-0000-0000-000000000003"]
 }
-Status	code	When
-400	VALIDATION_ERROR	capacity missing or negative (detail: capacity); lower than registeredCount (we never remove registered students); id isn't a number
-400	INVALID_JSON	The body isn't valid JSON
-401	UNAUTHORIZED	No or invalid token
-403	FORBIDDEN	A student
-404	NOT_FOUND	No event with that id
-/opportunities — job and internship posting
-Endpoint	Auth	Answer
-GET /opportunities?q=&type=&page=&pageSize=	Anyone	200 { items, page, pageSize, totalCount }
-GET /opportunities/{id}	Anyone	200 one posting, or 404 NOT_FOUND
-POST /opportunities	staff or admin	the saved posting
-PUT /opportunities/{id}	staff or admin	the updated posting
-DELETE /opportunities/{id}	staff or admin	no body
-A posting: { id, title, employer, type, description, link, deadline, datePosted }. type is Internship, Full-time or On-campus.
+```
 
-Changed responses (additive)
-GET /events/{id}/register now includes remind, waitlisted and waitlistPosition:
+| Status | `code` | When |
+|---|---|---|
+| 400 | `VALIDATION_ERROR` | `capacity` missing or negative (`detail`: `capacity`); lower than `registeredCount` (we never remove registered students); `id` isn't a number |
+| 400 | `INVALID_JSON` | The body isn't valid JSON |
+| 401 | `UNAUTHORIZED` | No or invalid token |
+| 403 | `FORBIDDEN` | A student |
+| 404 | `NOT_FOUND` | No event with that `id` |
 
+---
+
+## `/opportunities` — job and internship posting
+
+| Endpoint | Auth | Answer |
+|---|---|---|
+| `GET /opportunities?q=&type=&page=&pageSize=` | Anyone | `200` `{ items, page, pageSize, totalCount }` |
+| `GET /opportunities/{id}` | Anyone | `200` one posting, or `404 NOT_FOUND` |
+| `POST /opportunities` | staff or admin | the saved posting |
+| `PUT /opportunities/{id}` | staff or admin | the updated posting |
+| `DELETE /opportunities/{id}` | staff or admin | no body |
+
+A posting: `{ id, title, employer, type, description, link, deadline, datePosted }`. `type` is `Internship`, `Full-time` or `On-campus`.
+
+---
+
+## Changed responses *(additive)*
+
+**`GET /events/{id}/register`** now includes `remind`, `waitlisted` and `waitlistPosition`:
+```json
 { "eventId": 3, "registered": false, "registeredAt": null, "remind": false,
   "waitlisted": true, "waitlistPosition": 2 }
-Not registered and not waiting → "registered": false, "registeredAt": null, "remind": false, "waitlisted": false, "waitlistPosition": null.
-waitlistPosition 1 = next to get a seat.
-Errors unchanged from [Interface Contract v6](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v6).
-POST /events/{id}/register (201 Created) now includes remind, always false for a new registration:
+```
+- Not registered and not waiting → `"registered": false, "registeredAt": null, "remind": false, "waitlisted": false, "waitlistPosition": null`.
+- `waitlistPosition` 1 = next to get a seat.
+- Errors unchanged from [[Interface Contract v6]].
 
+**`POST /events/{id}/register`** (`201 Created`) now includes `remind`, always `false` for a new registration:
+```json
 { "id": 12, "eventId": 3, "userId": "00000000-0000-0000-0000-000000000003",
   "createdAt": "2026-10-12T19:45:03", "remind": false }
-Errors unchanged from [Interface contract v5](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-contract-v5).
+```
+Errors unchanged from [[Interface contract v5]].
 
-DELETE /events/{id}/register: response unchanged (204). New behavior: the freed seat goes to the first person on the waitlist, if anyone is waiting.
+**`DELETE /events/{id}/register`**: response unchanged (`204`). New behavior: the freed seat goes to the first person on the waitlist, if anyone is waiting.
 
-Calls we make to other subsystems
-To	Call	When	If it fails
-Shared Core	GET {SHARED_CORE_URL}/auth/validate	Every protected request (shared-core mode)	503 SERVICE_DOWN
-Shared Core	POST {SHARED_CORE_URL}/auth/login (new)	POST /session/login (shared-core mode)	503 SERVICE_DOWN
-Notifications	POST {NOTIFICATIONS_URL}/api/notifications/template with {"templateId": "registration", "userId", "params": {"title", "date", "time", "link"}}	After a registration is saved: POST /events/{id}/register, or a waitlisted student gets a seat. Sent only after the database commit	Registration still succeeds (201); we log a warning. 2 s timeout, no retry
-Assumptions (no answer yet)
-Assumption	Asked	If it changes
-Notifications runs on port 8082 locally (theirs and ours both default to 8080)	Notifications, Shared Core	Set NOTIFICATIONS_URL
-Shared Core runs as shared-core:8081 in the combined docker-compose	Shared Core	Set SHARED_CORE_URL
-The gateway routes /session/* to us	Shared Core	We rename the path before the freeze
-Settings
-Variable	Default	What it does
-AUTH_MODE	fake	fake or shared-core (unchanged)
-SHARED_CORE_URL	http://localhost:8081 (Docker: http://host.docker.internal:8081)	Where Shared Core runs (unchanged)
-NOTIFICATIONS_URL (new)	http://localhost:8082 (Docker: http://host.docker.internal:8082)	Where Notifications runs (registration confirmations)
-VITE_DEV_TOKEN (website build)	(empty) changed	Empty = start logged out and use the login bar. A test token (fake mode only) starts already logged in. Was student-token
-Errors: format and all codes
-Format unchanged: {"error": "...", "code": "...", "detail": "..."}. New codes in v8 are marked.
+---
 
-Status	code
-400	VALIDATION_ERROR, INVALID_JSON
-401	UNAUTHORIZED
-403	FORBIDDEN, ACCOUNT_SUSPENDED
-404	NOT_FOUND, NOT_REGISTERED, NOT_WAITLISTED (new)
-405	METHOD_NOT_ALLOWED
-409	ALREADY_REGISTERED, EVENT_FULL, ALREADY_WAITLISTED (new), SPOTS_AVAILABLE (new)
-500	INTERNAL_ERROR
-503	SERVICE_DOWN
-Planned changes before the freeze
+## Calls we make to other subsystems
+
+| To | Call | When | If it fails |
+|---|---|---|---|
+| **Shared Core** | `GET {SHARED_CORE_URL}/auth/validate` | Every protected request (`shared-core` mode) | `503 SERVICE_DOWN` |
+| **Shared Core** | `POST {SHARED_CORE_URL}/auth/login` *(new)* | `POST /session/login` (`shared-core` mode) | `503 SERVICE_DOWN` |
+| **Notifications** | `POST {NOTIFICATIONS_URL}/api/notifications/template` with `{"templateId": "registration", "userId", "params": {"title", "date", "time", "link"}}` | After a registration is saved: `POST /events/{id}/register`, or a waitlisted student gets a seat. Sent only after the database commit | Registration still succeeds (`201`); we log a warning. 2 s timeout, no retry |
+
+### Assumptions (no answer yet)
+
+| Assumption | Asked | If it changes |
+|---|---|---|
+| Notifications runs on port **8082** locally (theirs and ours both default to 8080) | Notifications, Shared Core | Set `NOTIFICATIONS_URL` |
+| Shared Core runs as `shared-core:8081` in the combined docker-compose | Shared Core | Set `SHARED_CORE_URL` |
+| The gateway routes `/session/*` to us | Shared Core | We rename the path before the freeze |
+
+---
+
+## Settings
+
+| Variable | Default | What it does |
+|---|---|---|
+| `AUTH_MODE` | `fake` | `fake` or `shared-core` *(unchanged)* |
+| `SHARED_CORE_URL` | `http://localhost:8081` (Docker: `http://host.docker.internal:8081`) | Where Shared Core runs *(unchanged)* |
+| `NOTIFICATIONS_URL` *(new)* | `http://localhost:8082` (Docker: `http://host.docker.internal:8082`) | Where Notifications runs (registration confirmations) |
+| `VITE_DEV_TOKEN` (website build) | *(empty)* **changed** | Empty = start logged out and use the login bar. A test token (fake mode only) starts already logged in. Was `student-token` |
+
+---
+
+## Errors: format and all codes
+
+Format unchanged: `{"error": "...", "code": "...", "detail": "..."}`. **New codes in v8 are marked.**
+
+| Status | `code` |
+|---|---|
+| 400 | `VALIDATION_ERROR`, `INVALID_JSON` |
+| 401 | `UNAUTHORIZED` |
+| 403 | `FORBIDDEN`, `ACCOUNT_SUSPENDED` |
+| 404 | `NOT_FOUND`, `NOT_REGISTERED`, `NOT_WAITLISTED` *(new)* |
+| 405 | `METHOD_NOT_ALLOWED` |
+| 409 | `ALREADY_REGISTERED`, `EVENT_FULL`, `ALREADY_WAITLISTED` *(new)*, `SPOTS_AVAILABLE` *(new)* |
+| 500 | `INTERNAL_ERROR` |
+| 503 | `SERVICE_DOWN` |
+
+---
+
+## Planned changes before the freeze
+
 All additive: v8 callers keep working.
 
-Change	Why	For
-Pagination: every list also returns data + total, next to items + totalCount	Shared Core's conventions.md standard. items/totalCount stay until the Integration Sprint	Everyone; Tracker reads items today
-Second path: GET /events/registered/{userId}, same as GET /users/{userId}/events/registered	Shared Core's gateway owns /users	Tracker, Shared Core
-CORS for the Tracker's calendar page	Their page calls us from another origin	Tracker (waiting on their page's URL)
-"You got a spot" message when someone moves off the waitlist (waitlist_promoted template)	Today a promoted student gets the registration message; we switch once Notifications adds the template	Notifications
-GET /resources live; student submit; staff approve (pending / approved / rejected)	Admin	
-PUT / DELETE /events/{id} (staff or admin)	—	—
-Open questions
-Question	For
-Will you read GET /registrations/reminders on a timer? Which staff/admin token will you use to call it?	Notifications
-Can you add userId to the template request and deliver to that user's inbox?	Notifications
-Can you add a waitlist_promoted template (params: title, date, time, location)?	Notifications
-Should Notifications get a message when a student cancels? (from v6)	Notifications
-Will your moderation queue read GET /resources?status=pending, and will you call PUT /resources/{id}/status when an admin decides?	Admin
-Does your admin dashboard want waitlist numbers (e.g. waiting count per event) for reporting?	Admin
-Your calendar still sends user "7", student-token, and a relative URL. When can you switch to UUIDs, real tokens and our URL? What origin should our CORS allow?	Application Tracker
-When will the combined docker-compose exist, and what service names and ports should each team use?	Shared Core
-Notifications' real path is /api/notifications/template, but your docs list /notifications/dispatch. Which will the gateway route?	Shared Core, Notifications
-[ Add a custom footer](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/_new?wiki%5Bname%5D=_Footer)
-Pages 9
-Find a page or section…
-[Home](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki)
-[Subsystem 3 — Interface Contract v8](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#subsystem-3--interface-contract-v8)
-[What changed since v6](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#what-changed-since-v6)
-[Status at a glance](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#status-at-a-glance)
-[Authentication](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#authentication)
-[AUTH_MODE(unchanged from v6)](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#auth_mode-unchanged-from-v6)
-[Test users](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#test-users)
-[GET /events?q= — keyword search (new)](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-eventsq--keyword-search-new)
-[POST /session/login — log in (new)](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#post-sessionlogin--log-in-new)
-[GET /session/me — who am I? (new)](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-sessionme--who-am-i-new)
-[PUT /events/{id}/register/reminder — set a reminder (new)](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#put-eventsidregisterreminder--set-a-reminder-new)
-[GET /registrations/reminders — who wants a reminder (new)](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-registrationsreminders--who-wants-a-reminder-new)
-[GET /users/me/events/registered — my registered events](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-usersmeeventsregistered--my-registered-events)
-[How the waitlist works](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#how-the-waitlist-works)
-[POST /events/{id}/waitlist — join the waitlist](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#post-eventsidwaitlist--join-the-waitlist)
-[DELETE /events/{id}/waitlist — leave the waitlist](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#delete-eventsidwaitlist--leave-the-waitlist)
-[GET /events/{id}/waitlist — see an event's waitlist](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#get-eventsidwaitlist--see-an-events-waitlist)
-[PUT /events/{id}/capacity — change capacity](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#put-eventsidcapacity--change-capacity)
-[/opportunities — job and internship posting](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#opportunities--job-and-internship-posting)
-[Changed responses (additive)](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#changed-responses-additive)
-[Calls we make to other subsystems](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#calls-we-make-to-other-subsystems)
-[Assumptions (no answer yet)](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#assumptions-no-answer-yet)
-[Settings](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#settings)
-[Errors: format and all codes](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#errors-format-and-all-codes)
-[Planned changes before the freeze](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#planned-changes-before-the-freeze)
-[Open questions](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki#open-questions)
-[Docker and Architecture](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Docker-and-Architecture)
-[Interface Contract v1](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v1)
-[Interface Contract v2](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v2)
-[Interface Contract v3](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v3)
-[Interface Contract v4](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v4)
-[Interface contract v5](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-contract-v5)
-[Interface Contract v6](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v6)
-[Interface Contract v9](https://github.com/gmu-cs321-fall2026/Events_and_Resources/wiki/Interface-Contract-v9)
+| Change | Why | For |
+|---|---|---|
+| **Pagination:** every list also returns `data` + `total`, next to `items` + `totalCount` | Shared Core's `conventions.md` standard. `items`/`totalCount` stay until the Integration Sprint | Everyone; Tracker reads `items` today |
+| **Second path:** `GET /events/registered/{userId}`, same as `GET /users/{userId}/events/registered` | Shared Core's gateway owns `/users` | Tracker, Shared Core |
+| **CORS** for the Tracker's calendar page | Their page calls us from another origin | Tracker (waiting on their page's URL) |
+| "You got a spot" message when someone moves off the waitlist (`waitlist_promoted` template) | Today a promoted student gets the registration message; we switch once Notifications adds the template | Notifications |
+| `GET /resources` live; student submit; staff approve (`pending` / `approved` / `rejected`) | Admin |
+| `PUT` / `DELETE /events/{id}` (staff or admin) | — | — |
+
+## Open questions
+
+| Question | For |
+|---|---|
+| Will you read `GET /registrations/reminders` on a timer? Which staff/admin token will you use to call it? | Notifications |
+| Can you add `userId` to the template request and deliver to that user's inbox? | Notifications |
+| Can you add a `waitlist_promoted` template (params: `title`, `date`, `time`, `location`)? | Notifications |
+| Should Notifications get a message when a student **cancels**? *(from v6)* | Notifications |
+| Will your moderation queue read `GET /resources?status=pending`, and will you call `PUT /resources/{id}/status` when an admin decides? | Admin |
+| Does your admin dashboard want waitlist numbers (e.g. waiting count per event) for reporting? | Admin |
+| Your calendar still sends user `"7"`, `student-token`, and a relative URL. When can you switch to UUIDs, real tokens and our URL? What origin should our CORS allow? | Application Tracker |
+| When will the combined docker-compose exist, and what service names and ports should each team use? | Shared Core |
+| Notifications' real path is `/api/notifications/template`, but your docs list `/notifications/dispatch`. Which will the gateway route? | Shared Core, Notifications |
